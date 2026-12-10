@@ -1,0 +1,20 @@
+Actual local Python 3.13.5 execution
+Command: python -B -m unittest discover -s tests -v
+test_bad_schema (test_main.Tests.test_bad_schema) ... ok
+test_cli (test_main.Tests.test_cli) ... ok
+test_cli_invalid_json (test_main.Tests.test_cli_invalid_json) ... ok
+test_edge_1 (test_main.Tests.test_edge_1) ... ok
+test_edge_2 (test_main.Tests.test_edge_2) ... ok
+test_invalid_1 (test_main.Tests.test_invalid_1) ... ok
+test_invalid_2 (test_main.Tests.test_invalid_2) ... ok
+test_invalid_3 (test_main.Tests.test_invalid_3) ... ok
+test_result_1 (test_main.Tests.test_result_1) ... ok
+test_result_2 (test_main.Tests.test_result_2) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.330s
+
+OK
+
+CLI demo: exit 0; output recorded in examples/output.json
+Remote CI not verified.

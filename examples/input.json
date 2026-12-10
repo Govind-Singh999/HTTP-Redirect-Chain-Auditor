@@ -1,0 +1,15 @@
+{
+  "max_hops": 1,
+  "chain": [
+    {
+      "url": "https://example.invalid/a",
+      "status": 302,
+      "next": "https://example.invalid/b"
+    },
+    {
+      "url": "https://example.invalid/b",
+      "status": 200,
+      "next": null
+    }
+  ]
+}
